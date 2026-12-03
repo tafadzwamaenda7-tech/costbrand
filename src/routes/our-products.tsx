@@ -7,6 +7,7 @@ export const Route = createFileRoute("/our-products")({
     siteMeta(
       "Horticulture",
       "Explore Costbrand's horticulture and fresh produce work, from growing and sourcing to market enquiries.",
+      { path: "/our-products", canonicalPath: "/horticulture" },
     ),
   component: ProductsPage,
 });

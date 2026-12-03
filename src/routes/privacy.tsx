@@ -7,6 +7,7 @@ export const Route = createFileRoute("/privacy")({
     siteMeta(
       "Privacy Policy",
       "How Costbrand Private Limited collects, uses and protects personal information.",
+      { path: "/privacy" },
     ),
   component: () => <PolicyPage slug="privacy-policy" />,
 });

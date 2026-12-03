@@ -14,6 +14,7 @@ export const Route = createFileRoute("/contact-us")({
     siteMeta(
       "Contact Us",
       "Contact Costbrand Private Limited, a Zimbabwean company, for premium vegetables, fresh fruit and global produce sourcing enquiries.",
+      { path: "/contact-us" },
     ),
   component: ContactPage,
 });

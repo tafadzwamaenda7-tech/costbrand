@@ -7,6 +7,7 @@ export const Route = createFileRoute("/horticulture")({
     siteMeta(
       "Horticulture",
       "Growing quality horticultural products for Zimbabwean and international markets.",
+      { path: "/horticulture" },
     ),
   component: () => <main><HorticulturePage /></main>,
 });

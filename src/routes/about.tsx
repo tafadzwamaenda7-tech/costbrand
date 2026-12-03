@@ -7,6 +7,7 @@ export const Route = createFileRoute("/about")({
     siteMeta(
       "About Us",
       "Learn about Costbrand Enterprises (Private) Limited, a Zimbabwean agricultural enterprise and international supply-chain company.",
+      { path: "/about" },
     ),
   component: () => <main><AboutSection /></main>,
 });

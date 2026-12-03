@@ -6,6 +6,7 @@ export const Route = createFileRoute("/cookie-policy")({
     siteMeta(
       "Cookie Policy",
       "Information about cookies, website functionality and your privacy choices at Costbrand Private Limited.",
+      { path: "/cookie-policy" },
     ),
   component: () => <PolicyPage slug="cookie-policy" />,
 });

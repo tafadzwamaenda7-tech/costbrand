@@ -16,6 +16,7 @@ export const Route = createFileRoute("/")({
     siteMeta(
       "From Farm to Market. From Zimbabwe to the World.",
       "Costbrand is a Zimbabwean agricultural company bringing together agriculture, horticulture, machinery and international sourcing.",
+      { path: "/" },
     ),
   component: Index,
 });

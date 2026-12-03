@@ -7,6 +7,7 @@ export const Route = createFileRoute("/terms")({
     siteMeta(
       "Terms of Use",
       "Terms for using the Costbrand Private Limited website.",
+      { path: "/terms" },
     ),
   component: () => <PolicyPage slug="terms-and-conditions" />,
 });

@@ -6,6 +6,7 @@ export const Route = createFileRoute("/agriculture")({
   head: () => siteMeta(
     "Agriculture",
     "Explore Costbrand's agricultural work across production, crop and grain growing, commercial farming, irrigation and farm development.",
+    { path: "/agriculture" },
   ),
   component: AgriculturePage,
 });

@@ -7,6 +7,7 @@ export const Route = createFileRoute("/production-and-global-sourcing")({
     siteMeta(
       "International Sourcing",
       "A considered sourcing process that connects requirements with supplier conversations and the next steps toward Zimbabwe.",
+      { path: "/production-and-global-sourcing", canonicalPath: "/international-sourcing" },
     ),
   component: SourcingPage,
 });

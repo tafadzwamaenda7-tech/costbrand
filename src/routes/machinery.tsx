@@ -6,6 +6,7 @@ export const Route = createFileRoute("/machinery")({
   head: () => siteMeta(
     "Machinery",
     "Discuss agricultural machinery and equipment enquiries with Costbrand, including farm equipment, irrigation, pumps and processing.",
+    { path: "/machinery" },
   ),
   component: MachineryPage,
 });
