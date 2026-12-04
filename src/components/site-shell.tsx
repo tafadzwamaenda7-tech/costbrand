@@ -753,6 +753,12 @@ export function SiteFooter() {
       <div className="content-width footer-bottom">
         <span>© {new Date().getFullYear()} Costbrand Enterprises (Private) Limited</span>
         <span>Growing Zimbabwe. Connecting Global Markets.</span>
+        <span className="footer-credit">
+          Powered by{" "}
+          <a href="https://swutchtabs.co.zw" target="_blank" rel="noopener noreferrer">
+            SWUTCHTABS
+          </a>
+        </span>
       </div>
     </footer>
   );
