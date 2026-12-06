@@ -7,7 +7,7 @@ import { assets } from "@/lib/site-assets";
  */
 const configuredSiteUrl = import.meta.env.VITE_SITE_URL?.trim();
 
-export const SITE_URL = (configuredSiteUrl || "https://costbrand.co.zw").replace(/\/+$/, "");
+export const SITE_URL = (configuredSiteUrl || "https://costbrand.com").replace(/\/+$/, "");
 
 export const SITE_NAME = "Costbrand Enterprises (Private) Limited";
 

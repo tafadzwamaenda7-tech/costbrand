@@ -72,8 +72,8 @@ describe("sitemap", () => {
   });
 
   it("publishes the same sitemap as a static public file", () => {
-    const publicSitemap = readFileSync("public/sitemap.xml", "utf8");
+    const publicSitemap = readFileSync("public/sitemap.xml", "utf8").replace(/\r\n/g, "\n");
 
-    expect(publicSitemap).toBe(renderSitemap("https://costbrand.co.zw"));
+    expect(publicSitemap).toBe(renderSitemap("https://costbrand.com"));
   });
 });

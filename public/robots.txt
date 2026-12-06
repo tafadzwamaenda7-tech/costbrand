@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://costbrand.co.zw/sitemap.xml
+Sitemap: https://costbrand.com/sitemap.xml
