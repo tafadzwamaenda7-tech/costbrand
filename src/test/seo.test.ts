@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+
 import { describe, expect, it } from "vitest";
 
 import { renderSitemap, sitemapEntries } from "@/lib/sitemap";
@@ -67,5 +69,11 @@ describe("sitemap", () => {
     for (const entry of sitemapEntries) {
       expect(xml).toContain(`<loc>${SITE_URL}${entry.path}</loc>`);
     }
+  });
+
+  it("publishes the same sitemap as a static public file", () => {
+    const publicSitemap = readFileSync("public/sitemap.xml", "utf8");
+
+    expect(publicSitemap).toBe(renderSitemap("https://costbrand.co.zw"));
   });
 });
