@@ -9,7 +9,7 @@ export const Route = createFileRoute("/sitemap.xml")({
         new Response(renderSitemap(), {
           headers: {
             "content-type": "application/xml; charset=utf-8",
-            "cache-control": "public, max-age=3600, s-maxage=86400",
+            "cache-control": "no-store, max-age=0",
           },
         }),
     },
