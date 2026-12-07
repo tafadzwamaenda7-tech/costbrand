@@ -13,6 +13,10 @@ const aliases = [
 ];
 
 describe("SEO metadata", () => {
+  it("uses the canonical production domain", () => {
+    expect(SITE_URL).toBe("https://www.costbrands.co.zw");
+  });
+
   it("builds an absolute canonical URL and social tags for a page", () => {
     const head = siteMeta("Horticulture", "Fresh produce.", { path: "/horticulture" });
 
